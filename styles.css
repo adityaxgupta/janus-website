@@ -1,0 +1,87 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.header
+{
+    min-width: 100vw;
+    background-color: red;
+    min-height: 8vh;
+}
+
+.tabcontent
+{
+    display: none;
+    padding: 20px;
+}
+
+.master-tabs
+{
+    overflow: hidden;
+    background-color: green;
+    border: 2px solid black;
+}
+
+.master-tabs button
+{
+    cursor: pointer;
+    min-width: 33%;
+    max-width: 33%;
+    padding:10px
+}
+
+.master-tabs button.active 
+{
+    background-color: #ccc;
+}
+
+
+#General
+{
+    background-color: blue;
+}
+
+#OpenRouter
+{
+    background-color: yellow;
+}
+
+#Custom
+{
+    background-color: green;
+}
+
+.grid-row 
+{
+    display: grid;
+    gap: 20px;
+    margin-bottom: 20px;
+    grid-template-columns: 7fr 3fr;
+}
+
+/* .grid-row:nth-child(odd) 
+{
+    grid-template-columns: 7fr 3fr;
+} */
+
+.grid-row:nth-child(even) 
+{
+    grid-template-columns: 3fr 7fr;
+}
+
+.leftbig,
+.rightbig
+{
+    background-color: plum;
+    height: 10vh;
+}
+
+.rightsmall,
+.leftsmall 
+{
+    background-color: purple;
+    height: 10vh;
+}
